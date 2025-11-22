@@ -270,7 +270,7 @@ export default function MainContent() {
                             <CardMedia
                                 component="img"
                                 alt={menu.name}
-                                image={menu.image_url}
+                                // image={menu.image_url}
                                 sx={{
                                     height: {sm: 'auto', md: '50%'},
                                     aspectRatio: {sm: '16 / 9', md: ''},

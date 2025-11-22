@@ -80,6 +80,18 @@ export type TReservation = {
     remark: string
 }
 
+export type TOrders = {
+    id: number,
+    transaction_id: string,
+    user_id: number,
+    table_number: string,
+    status: string,
+    total_price: string,
+    user: TUser,
+    tables: TTables[],
+    action: () => void;
+}
+
 export type Void = {
     (): void;
 }
